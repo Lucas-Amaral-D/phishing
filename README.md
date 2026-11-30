@@ -8,7 +8,7 @@ Phishing usa páginas e endereços enganosos para induzir ações como informar 
 
 ## Objetivos e dados
 
-Auditar os preditores, comparar cinco classificadores e uma referência trivial, medir generalização por domínio e demonstrar inferência lexical local. A fonte é o PhiUSIIL UCI 967, com 235.795 linhas, 54 preditores, 100.945 registros de phishing e 134.850 legítimos. A edição Kaggle indicada no enunciado foi auditada em separado. [Catálogo UCI](https://archive.ics.uci.edu/dataset/967/phiusiil%2Bphishing%2Burl%2Bdataset) · [Dados e licença](data/README.md)
+Auditar os preditores, comparar cinco classificadores e uma referência trivial, medir generalização por domínio e demonstrar inferência lexical local. A fonte é o PhiUSIIL UCI 967, com 235.795 linhas, 54 preditores, 100.945 registros de phishing e 134.850 legítimos. O Kaggle é uma das fontes sugeridas na atividade. Uma edição disponível lá foi auditada separadamente. [Catálogo UCI](https://archive.ics.uci.edu/dataset/967/phiusiil%2Bphishing%2Burl%2Bdataset) · [Dados e licença](data/README.md)
 
 ## Metodologia, modelos e tecnologias
 
@@ -99,6 +99,5 @@ Gere os artefatos Joblib com a execução completa. A aplicação usa a mesma ex
 
 Prasad e Chandra descrevem a construção da base e seus atributos. As referências dos algoritmos e do estudo estão no relatório. [Publicação dos autores](https://doi.org/10.1016/j.cose.2023.103545) · [Referências do projeto](RELATORIO.md#referências)
 
-- Integrante 1 — nome pendente
-- Integrante 2 — nome pendente
-- Integrante 3 — nome pendente
+- Samuel Matsukami
+- Lucas Amaral
