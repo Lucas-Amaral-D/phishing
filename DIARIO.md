@@ -103,3 +103,21 @@ O teste inicial de repetição da reserva encontrou uma diferença entre chaves 
 ### Pendências
 
 Definir a divisão das falas para a apresentação. As extensões de pesquisa estão documentadas no relatório.
+
+## Sessão 04 — 02/12/2026 — Teste manual do protótipo
+
+### Objetivo
+
+Verificar a classificação de uma URL legítima na interface do PHISHIELD.
+
+### Atividades executadas
+
+A URL `https://example.org`, reservada para exemplos e documentação, foi submetida na aba **Análise de URL** do Streamlit na execução local `completo-7f61d294baf24cf4818d7a0158acf7e5`.
+
+### Resultados e evidências
+
+O rótulo esperado era **legítimo**. O modelo retornou **provável phishing**, com pontuação de 0,999 e limiar de 0,500. O resultado foi registrado como um falso positivo. A pontuação é uma saída do modelo sem calibração probabilística.
+
+### Decisões tomadas e justificativas
+
+O caso será usado para ilustrar, na apresentação, uma limitação do modelo lexical. A [análise de sensibilidade](results/experiments/completo-e00004fe47f74cb1994965d5c8d0d5b4/sensibilidade_coleta.json) já registrava diferenças de desempenho associadas ao formato das URLs na base. Determinar a causa desse erro específico ou estimar a frequência de falsos positivos exige uma avaliação com mais exemplos rotulados. O teste manual foi feito fora do protocolo de avaliação no conjunto reservado.
